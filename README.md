@@ -14,6 +14,7 @@ This project uses machine learning classification algorithms to predict the spec
 | Decision tree |1.0 |
 
 ![Confusion Matrix](confusion_matrix.png)
+![Confusion Matrix](knn_confusion.png)
 
 
 ## Conclusion
