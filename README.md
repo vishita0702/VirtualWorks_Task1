@@ -50,5 +50,3 @@ The Iris dataset contains:
 
 The experiment demonstrates how machine learning classification models can identify different Iris flower species based on their measurements. KNN and Decision Tree are compared against a simple baseline model to evaluate their classification performance. The model with the best test accuracy and fewer misclassifications is considered the preferred model.
 
-## Author
-Machine Learning Classification Project
